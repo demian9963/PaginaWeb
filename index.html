@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia — Tu Vendedora Inteligente en WhatsApp</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Bricolage+Grotesque:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <div class="nav-mark">A</div>Aurelia
+      </a>
+      <div class="nav-right">
+        <span class="toggle-lbl" id="themeLabel">Modo oscuro</span>
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema"></button>
+        <a href="#contacto" class="nav-cta">Contáctanos</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <section id="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="live-dot"></span>
+            Automatización inteligente para WhatsApp
+          </div>
+          <h1>Tu vendedora<br />en WhatsApp,<br /><em>las 24 horas.</em></h1>
+          <p class="hero-sub">Aurelia responde clientes, confirma pagos y entrega tu material automáticamente. Vos
+            descansás, ella vende.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/593XXXXXXXXX?text=Hola%21+Quiero+probar+Aurelia" target="_blank" class="btn-primary">
+              <svg class="wa-svg" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+              Consigue un Demo
+            </a>
+            <a href="#como" class="btn-ghost">¿Cómo funciona? ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="dash-card">
+            <div class="dash-bar">
+              <div class="tbar-dot"></div>
+              <div class="tbar-dot"></div>
+              <div class="tbar-dot"></div>
+            </div>
+            <div class="dash-body">
+              <div class="dash-stats">
+                <div class="d-stat">
+                  <div class="d-lbl">Ingresos</div>
+                  <div class="d-val dv-g">$595</div>
+                </div>
+                <div class="d-stat">
+                  <div class="d-lbl">Ventas</div>
+                  <div class="d-val">25</div>
+                </div>
+                <div class="d-stat">
+                  <div class="d-lbl">Campaña ⭐</div>
+                  <div class="d-val dv-p">Caligrafía</div>
+                </div>
+              </div>
+              <div class="dash-chart">
+                <div class="chart-lbl">Evolución de ingresos</div>
+                <div class="bars-row">
+                  <div class="b"></div>
+                  <div class="b"></div>
+                  <div class="b"></div>
+                  <div class="b"></div>
+                  <div class="b"></div>
+                  <div class="b"></div>
+                  <div class="b"></div>
+                  <div class="b"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="proof-strip">
+    <div class="container proof-container">
+      <div class="proof-item"><span class="proof-icon">🚀</span>
+        <div>
+          <div class="proof-num">24/7</div>
+          <div class="proof-lbl">Atención continua</div>
+        </div>
+      </div>
+      <div class="proof-item"><span class="proof-icon">⚡</span>
+        <div>
+          <div class="proof-num">&lt;2s</div>
+          <div class="proof-lbl">Tiempo de respuesta</div>
+        </div>
+      </div>
+      <div class="proof-item"><span class="proof-icon">📊</span>
+        <div>
+          <div class="proof-num">100%</div>
+          <div class="proof-lbl">Conversaciones registradas</div>
+        </div>
+      </div>
+      <div class="proof-item"><span class="proof-icon">🔒</span>
+        <div>
+          <div class="proof-num">0</div>
+          <div class="proof-lbl">Ventas perdidas por inactividad</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <section id="como">
+    <div class="inner">
+      <div class="sec-eye">Proceso</div>
+      <h2 class="sec-h2">En 4 pasos,<br />Aurelia trabaja por vos</h2>
+      <p class="sec-sub">Sin configuraciones complejas. La encendés una vez y ella vende siempre.</p>
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-n">01</div><span class="step-em">📄</span>
+          <h3>Subís tu material</h3>
+          <p>Cargás tus PDFs de campaña. Aurelia los lee y aprende todo sobre tu producto.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-n">02</div><span class="step-em">🔗</span>
+          <h3>Conectás WhatsApp</h3>
+          <p>Vinculás tu número Business en minutos. Sin código ni complicaciones técnicas.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-n">03</div><span class="step-em">🤖</span>
+          <h3>Aurelia atiende y vende</h3>
+          <p>Responde consultas, confirma pagos con foto y entrega el material automáticamente.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-n">04</div><span class="step-em">📈</span>
+          <h3>Vos monitoreás todo</h3>
+          <p>Tu dashboard muestra ingresos, campañas estrella e historial completo de ventas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="funciones">
+    <div class="inner">
+      <div class="sec-eye">Funcionalidades</div>
+      <h2 class="sec-h2">Todo lo que necesitás<br />para vender en WhatsApp</h2>
+      <div class="feat-layout">
+        <div class="feat-list">
+          <div class="feat-item">
+            <div class="feat-ico">🧠</div>
+            <div>
+              <h4>Respuestas inteligentes con IA</h4>
+              <p>Aprende tu material y responde con precisión, alineada a tu campaña activa.</p>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-ico">🖼️</div>
+            <div>
+              <h4>Verificación de comprobantes</h4>
+              <p>El cliente manda la foto del pago, vos aprobás o rechazás con un toque.</p>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-ico">🎤</div>
+            <div>
+              <h4>Transcripción de audios</h4>
+              <p>Si el cliente manda un audio, Aurelia lo convierte en texto y responde naturalmente.</p>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-ico">📊</div>
+            <div>
+              <h4>Dashboard en tiempo real</h4>
+              <p>Visualizá ingresos, campañas estrella y rendimiento de ventas en un panel hermoso.</p>
+            </div>
+          </div>
+        </div>
+        <div class="dual-mockup">
+          <img src="img/conversacion.png" alt="Conversación de Aurelia en WhatsApp y Facebook Ad" class="mockup-img">
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section id="campanias">
+    <div class="inner" style="text-align:center">
+      <div class="sec-eye">Versatilidad</div>
+      <h2 class="sec-h2">Funciona para<br />cualquier tipo de curso</h2>
+      <p class="sec-sub" style="margin:0 auto">Configurás cada campaña con su propio material, precio y mensaje de
+        entrega.</p>
+      <div class="camp-grid">
+        <div class="camp-card"><span class="camp-em">🖊️</span>
+          <div class="camp-name">Lettering</div>
+          <div class="camp-desc">Caligrafía y tipografía</div>
+        </div>
+        <div class="camp-card"><span class="camp-em">🎂</span>
+          <div class="camp-name">Repostería</div>
+          <div class="camp-desc">Pastelería artesanal</div>
+        </div>
+        <div class="camp-card"><span class="camp-em">🎨</span>
+          <div class="camp-name">Diseño</div>
+          <div class="camp-desc">Branding e ilustración</div>
+        </div>
+        <div class="camp-card"><span class="camp-em">📸</span>
+          <div class="camp-name">Fotografía</div>
+          <div class="camp-desc">Técnica y edición</div>
+        </div>
+        <div class="camp-card"><span class="camp-em">💪</span>
+          <div class="camp-name">Fitness</div>
+          <div class="camp-desc">Planes de entrenamiento</div>
+        </div>
+        <div class="camp-card"><span class="camp-em">💻</span>
+          <div class="camp-name">Tecnología</div>
+          <div class="camp-desc">Programación digital</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonios">
+    <div class="inner">
+      <div class="sec-eye">Lo que dicen</div>
+      <h2 class="sec-h2">Emprendedores<br />que ya confían</h2>
+      <div class="testi-grid">
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"Antes perdía ventas porque no podía responder a todas horas. Aurelia vende mientras duermo. Recuperé la
+            inversión en la primera semana."</p>
+          <div class="t-author">
+            <div class="t-av av1">M</div>
+            <div>
+              <div class="t-name">María José</div>
+              <div class="t-role">Cursos de Lettering · Ecuador</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"Mis clientes no se dan cuenta de que es automático. Responde tan natural que me preguntan cómo tengo tanta
+            energía 😂"</p>
+          <div class="t-author">
+            <div class="t-av av2">C</div>
+            <div>
+              <div class="t-name">Carlos Andrade</div>
+              <div class="t-role">Repostería Artesanal · Quito</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"El dashboard es increíble. Veo exactamente qué campaña funciona y cuánto dinero entra. Es como tener
+            vendedora y analista juntas."</p>
+          <div class="t-author">
+            <div class="t-av av3">L</div>
+            <div>
+              <div class="t-name">Laura Sánchez</div>
+              <div class="t-role">Diseño Gráfico · Bogotá</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="blob blob-3"></div>
+    <div class="sec-eye" style="text-align:center;margin-bottom:14px">¿Listo para automatizar?</div>
+    <h2>Empezá hoy.<br />Vendé <em class="gradient-text">siempre.</em></h2>
+    <p>Conversemos por WhatsApp. Te mostramos cómo Aurelia transforma tu negocio en menos de 24 horas.</p>
+    <a href="https://wa.me/593XXXXXXXXX?text=Hola%21+Quiero+saber+m%C3%A1s+sobre+Aurelia" target="_blank"
+      class="cta-big">
+      <svg style="width:26px;height:26px;fill:currentColor;flex-shrink:0" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+      </svg>
+      Contactar por WhatsApp
+    </a>
+    <div class="cta-note">Sin compromiso · Respuesta en minutos · 100% gratis para comenzar</div>
+  </section>
+
+  <footer>
+    <div class="container footer-container">
+      <div class="f-logo">Aurelia</div>
+      <p>© 2026 Aurelia. Tu vendedora inteligente en WhatsApp.</p>
+      <p>Hecho con 💜 en Ecuador</p>
+    </div>
+  </footer>
+
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
